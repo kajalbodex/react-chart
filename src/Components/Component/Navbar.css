@@ -1,0 +1,117 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 250px; /* Sidebar ki width */
+  right: 0;
+  height: 70px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 0 20px;
+
+  background: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+
+  z-index: 1000;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.nav-left h2 {
+  color: #333;
+  font-size: 24px;
+}
+
+.menu-btn {
+  border: none;
+  background: none;
+  font-size: 24px;
+  cursor: pointer;
+  display: none;
+}
+
+.search-box {
+  margin-left: 800px;
+  width: 350px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  background: #f3f4f6;
+  border-radius: 8px;
+  padding: 0 15px;
+}
+
+.search-icon {
+  color: gray;
+  margin-right: 10px;
+}
+
+.search-box input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 16px;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.nav-icon {
+  font-size: 22px;
+  cursor: pointer;
+  color: #555;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.profile-icon {
+  font-size: 34px;
+  color: #2563eb;
+}
+
+/* ---------- Tablet ---------- */
+
+@media (max-width: 992px) {
+  .search-box {
+    width: 220px;
+  }
+}
+
+/* ---------- Mobile ---------- */
+
+@media (max-width: 768px) {
+  .menu-btn {
+    display: block;
+  }
+
+  .search-box {
+    display: none;
+  }
+
+  .nav-left h2 {
+    font-size: 20px;
+  }
+
+  .profile span {
+    display: none;
+  }
+
+  .navbar {
+    padding: 0 15px;
+  }
+}

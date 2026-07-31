@@ -1,0 +1,72 @@
+.sidebar {
+  width: 250px;
+  height: 100vh;
+  background: #191e25;
+  color: white;
+  position: fixed;
+  left: 0;
+  top: 0;
+  transition: 0.3s;
+  overflow-y: auto;
+}
+
+.sidebar-header {
+  height: 70px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.sidebar-header h2 {
+  font-size: 22px;
+}
+
+.close-btn {
+  display: none;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.sidebar-menu {
+  padding: 20px 0;
+}
+
+.sidebar-menu li {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 15px 25px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 17px;
+}
+
+.sidebar-menu li:hover {
+  background: #334155;
+}
+
+.sidebar-menu svg {
+  font-size: 20px;
+}
+
+/* ---------- Tablet & Mobile ---------- */
+
+@media (max-width: 768px) {
+  .sidebar {
+    left: -250px;
+    z-index: 1000;
+  }
+
+  .sidebar.active {
+    left: 0;
+  }
+
+  .close-btn {
+    display: block;
+  }
+}

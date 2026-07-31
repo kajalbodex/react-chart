@@ -1,0 +1,85 @@
+.pie-card {
+  width: 100%;
+  max-width: 520px;
+
+  margin: 20px auto;
+
+  padding: 20px;
+
+  border-radius: 18px;
+
+  background: linear-gradient(135deg, #ffffff, #eef4ff);
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+
+  transition: 0.4s;
+}
+
+.pie-card h2 {
+  text-align: center;
+}
+
+.pie-title {
+  text-align: center;
+  color: #333;
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+/* Chart Area */
+.pie-chart {
+  flex: 1;
+  width: 100%;
+}
+
+/* Pie Slice Hover */
+.recharts-sector {
+  cursor: pointer;
+  transition:
+    transform 0.3s ease,
+    filter 0.3s ease;
+}
+
+.recharts-sector:hover {
+  transform: scale(1.05);
+  transform-origin: center;
+  filter: drop-shadow(0 10px 15px rgba(0, 0, 0, 0.3));
+}
+
+/* Labels */
+.recharts-pie-label-text {
+  font-size: 14px;
+  font-weight: 600;
+  fill: #333;
+}
+
+/* Tooltip */
+.recharts-default-tooltip {
+  border: none !important;
+  border-radius: 10px !important;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2) !important;
+}
+
+/* Legend */
+.recharts-default-legend {
+  margin-top: 10px !important;
+  font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .pie-card {
+    width: 95%;
+    height: 350px;
+    padding: 15px;
+  }
+
+  .pie-title {
+    font-size: 20px;
+  }
+
+  .recharts-pie-label-text {
+    font-size: 12px;
+  }
+}
